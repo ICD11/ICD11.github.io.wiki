@@ -8,3 +8,7 @@ Welcome to the ICD11.github.io wiki!
 
 ## ICD11 Information Model 
 * http://icd11model.github.io/
+
+## Use Cases
+* Italy: Mobile ICD-11 search
+* Australia: Create mappings between ICD-10-AM to ICD-11 using ICD-11 API. 
