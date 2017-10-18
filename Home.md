@@ -12,3 +12,4 @@ Welcome to the ICD11.github.io wiki!
 ## Use Cases
 * Italy: Mobile ICD-11 search
 * Australia: Create mappings between ICD-10-AM to ICD-11 using ICD-11 API. 
+* Expressive mapping language to handle concept mappings
