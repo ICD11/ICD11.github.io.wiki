@@ -1,5 +1,7 @@
 Welcome to the ICD11.github.io wiki!
 
+## ICD-11 Release June 18, 2018
+* Official website: https://icd.who.int/
 
 ## ICD Web Service APIs
 * ICD-11 Web Services: https://icdaccessmanagement.who.int/
